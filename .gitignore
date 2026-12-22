@@ -1,0 +1,26 @@
+# dependencies / local environment
+node_modules/
+.qwen/
+.env
+.env.*
+*.log
+.DS_Store
+
+# build output
+dist/
+coverage/
+
+# downloaded datasets & generated motion library
+# regenerate: npm run motions:fetch && npm run motions:build
+data/
+public/motions/
+
+# local model choice (per-user)
+public/model.json
+
+# python cache
+__pycache__/
+*.pyc
+
+# partial downloads
+*.part
